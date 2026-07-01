@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Account.Api/Account.Api.csproj" />
+  <Project Path="Account.Core/Account.Core.csproj" />
+</Solution>
