@@ -4,6 +4,6 @@ namespace Account.Core.Infra.Interfaces
 {
     public interface IAccountRepository
     {
-        Task<AccountEntity> GetByEmailAsync(string email);
+        Task<AccountEntity?> GetByEmailAsync(string email);
     }
 }
