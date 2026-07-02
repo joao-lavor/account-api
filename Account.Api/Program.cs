@@ -11,6 +11,7 @@ services.AddServices()
         .AddRepositories(configuration);
 
 services.AddControllers();
+services.AddSwagger();
 
 services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
@@ -28,6 +29,7 @@ services.AddEndpointsApiExplorer();
 
 var app = builder.Build();
 
+app.SwaggerConfiguration();
 app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
