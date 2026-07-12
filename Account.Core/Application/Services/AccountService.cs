@@ -25,6 +25,11 @@ namespace Account.Core.Application.Services
             if (account == null)
                 return null;
 
+            if (!account.IsActive)
+            {
+                return null;
+            }
+
             var validPassword = BCrypt.Net.BCrypt.Verify(request.Password, account.PasswordHash);
             if (!validPassword)
                 return null;

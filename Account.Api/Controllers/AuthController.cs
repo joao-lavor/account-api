@@ -21,9 +21,11 @@ namespace Account.Api.Controllers
         [HttpPost("login")]
         public async Task<IActionResult> LoginAsync([FromBody] LoginRequest request)
         {
-            var validation = await _validator.ValidateAsync(request);
+           /* var validation = await _validator.ValidateAsync(request);
             if (!validation.IsValid)
                 return BadRequest(validation.Errors.Select(x => x.ErrorMessage));
+           */
+
 
             var _result = await _accountService.LoginAsync(request);
 
