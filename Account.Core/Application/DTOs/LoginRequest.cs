@@ -1,9 +1,14 @@
-﻿namespace Account.Core.Application.DTOs
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Account.Core.Application.DTOs
 {
     public class LoginRequest
     {
-        public string Email { get; set; }
-        public string Password { get; set; }
+        [Required(ErrorMessage = "É necessario informa o email")]
+        public required string Email { get; set; }
+
+        [Required(ErrorMessage = "É necessario informa o password")]
+        public required string Password { get; set; }
 
     }
 }
